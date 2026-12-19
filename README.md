@@ -2,12 +2,17 @@
 
 A 3D falling block puzzle game developed in C# and Unity. The project focuses on modular game architecture, three-dimensional grid management, collision detection, and configurable gameplay mechanics.
 
+## Gameplay
+
+![Gameplay Screenshot](gameplay.png)
+
 ## Technical Overview
 
 - **Language:** C#
 - **Game Engine:** Unity 2022.3.62f3
 - **Playfield:** Configurable 6 × 12 × 6 grid
 - **Development Period:** September 2025 to June 2026
+- **Tested Platform:** macOS (Apple Silicon)
 
 ## Features
 
@@ -58,11 +63,13 @@ A 3D falling block puzzle game developed in C# and Unity. The project focuses on
 
 Originally developed as an educational software project. The original source code and Unity configuration have been preserved.
 
-The original background music is excluded pending redistribution permission. Unused prototype assets may contain missing script references. Play mode and standalone builds have not yet been verified for this repository.
+Gameplay has been tested successfully using Unity 2022.3.62f3 on an Apple Silicon Mac. Standalone builds and fresh repository clones have not yet been tested.
+
+The original background music is excluded pending redistribution permission. Unused prototype assets may contain missing script references.
 
 ## Author
 
-Jamison Liu
+**Jamison Liu**
 
 Electrical and Computer Engineering, Rice University
 
