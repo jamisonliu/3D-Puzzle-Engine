@@ -1,47 +1,69 @@
-# 3D Block Puzzle
+# 3D Puzzle Engine
 
-A Unity/C# falling block puzzle project that explores grid-based gameplay in three dimensions.
+A 3D falling block puzzle game developed in C# and Unity. The project focuses on modular game architecture, three-dimensional grid management, collision detection, and configurable gameplay mechanics.
+
+## Technical Overview
+
+- **Language:** C#
+- **Game Engine:** Unity 2022.3.62f3
+- **Playfield:** Configurable 6 × 12 × 6 grid
+- **Development Period:** September 2025 to June 2026
 
 ## Features
 
-- Configurable 6 × 12 × 6 playfield
-- Camera-relative piece movement and rotation
-- Collision checks, wall kicks, gravity and lock delay
-- Bag-based randomization, hold, five-piece preview and ghost projection
-- Soft and hard drops, scoring, selectable line or layer clears
-- Settings menu with individual piece toggles
-- Free camera mode and game-over screen
+- Three-dimensional grid management and collision detection
+- Camera-relative movement and piece rotation
+- Wall kicks, gravity, and lock delay
+- Seven-bag randomization and five-piece preview
+- Ghost piece projection and piece holding
+- Hard and soft drops
+- Scoring and configurable line or layer clearing
+- Customizable block sets and gameplay settings
+- Free camera mode and game-over interface
 
-## Project structure
+## Project Structure
 
-- `Assets/Scripts/`: grid logic, piece movement, spawning, scoring and UI
-- `Assets/Scenes/`: HomeScreen, Tetris and GameOver
-- `Assets/Prefabs/Normal/`: playable piece prefabs
-- `Packages/`: Unity package dependencies
-- `ProjectSettings/`: editor and build configuration
+| Directory | Description |
+| --- | --- |
+| `Assets/Scripts/` | Grid management, movement, spawning, scoring, and UI logic |
+| `Assets/Scenes/` | Main menu, gameplay, and game-over scenes |
+| `Assets/Prefabs/Normal/` | Playable block prefabs |
+| `Packages/` | Unity package dependencies |
+| `ProjectSettings/` | Project and editor configuration |
 
-## Run locally
+## Getting Started
 
-1. Install Unity **2022.3.62f3** in Unity Hub.
-2. Download or clone this repository.
-3. In Unity Hub, add the project folder (the folder containing Assets, Packages and ProjectSettings).
-4. Let Unity resolve the dependencies and import assets.
-5. Open `Assets/Scenes/HomeScreen.unity`, then enter Play mode.
+1. Install Unity 2022.3.62f3 through Unity Hub.
+2. Clone or download this repository.
+3. Add the project folder to Unity Hub.
+4. Allow Unity to resolve dependencies and import assets.
+5. Open `Assets/Scenes/HomeScreen.unity`.
+6. Enter Play mode.
 
 ## Controls
 
 | Input | Action |
 | --- | --- |
-| W, A, S, D | Move a piece relative to the camera |
-| Left / Right arrow | Move sideways |
-| Z / Up arrow | Rotate |
+| W, A, S, D | Move relative to the camera |
+| Left / Right Arrow | Move sideways |
+| Z / Up Arrow | Rotate piece |
 | Right Shift | Rotate 180 degrees |
-| Down arrow | Soft drop |
+| Down Arrow | Soft drop |
 | Space | Hard drop |
 | C | Hold piece |
-| R | Restart |
-| Left Shift + mouse / movement keys | Free camera (right mouse button to look around) |
+| R | Restart game |
+| Left Shift | Free camera mode |
 
-## Notes
+## Project Status
 
-This is a personal educational project. All original Unity project files are preserved, including the original scripts, scene settings, music and prototype assets. The repository ignore file excludes the original background music from Git pending confirmation of its redistribution rights. A fresh clone may therefore have no background music. Some unused prototype prefabs reference a script that is not included. Unity play mode and standalone builds have not yet been verified. Review permissions for any third-party assets before publishing.
+Originally developed as an educational software project. The original source code and Unity configuration have been preserved.
+
+The original background music is excluded pending redistribution permission. Unused prototype assets may contain missing script references. Play mode and standalone builds have not yet been verified for this repository.
+
+## Author
+
+Jamison Liu
+
+Electrical and Computer Engineering, Rice University
+
+[LinkedIn](https://www.linkedin.com/in/jamisonliu) | [GitHub](https://github.com/jamisonliu)
