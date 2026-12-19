@@ -1,0 +1,30 @@
+# Unity generated files
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+# IDE generated files
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+*.suo
+*.pidb
+*.booproj
+*.unityproj
+*.userprefs
+# OS metadata and local secrets
+.DS_Store
+__MACOSX/
+.env
+.env.*
+*.keystore
+# Audio omitted pending redistribution permission
+/Assets/Audio/TetrisSong.mp3
+/Assets/Audio/TetrisSong.mp3.meta
