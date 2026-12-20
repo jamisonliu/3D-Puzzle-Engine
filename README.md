@@ -1,4 +1,4 @@
-# 3D Puzzle Engine
+# Voxel Puzzle Engine
 
 A 3D falling block puzzle game developed in C# and Unity. The project focuses on modular game architecture, three-dimensional grid management, collision detection, and configurable gameplay mechanics.
 
